@@ -10,7 +10,9 @@
 
 ### [Д.Груп — чат-бот поддержки сообщества VK](https://github.com/AlyxLight/dgroup-vk-support-analysis)
 
-Командный проект для внешнего заказчика. Подготовил функциональные и нефункциональные требования, разработал интерактивный прототип рабочего места сотрудников в Figma. Участвовал в согласовании решений и доработке документации после ревью.
+В составе команды подготовил 71 функциональное и 23 нефункциональных требования. В Figma разработал интерактивный прототип рабочего места модератора и консультанта из 20 экранов. Заказчик подтвердил, что использует материалы команды на следующем этапе проекта.
+
+[Письмо заказчика (PDF)](https://github.com/AlyxLight/dgroup-vk-support-analysis/blob/main/recommendations/dgroup-confirmation.pdf) · [Рекомендация Яндекс Практикума (PDF)](https://github.com/AlyxLight/dgroup-vk-support-analysis/blob/main/recommendations/yandex-practicum-recommendation.pdf)
 
 ### [School Activities Hub](https://github.com/AlyxLight/school-activities-hub)
 
